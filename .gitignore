@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Never commit filings or reviews: they are large, and belong to others or to you
+*.pdf
+*-coverage.json
+*-coverage.md
+ipo-reviews/
+
+# Secrets
+.env
